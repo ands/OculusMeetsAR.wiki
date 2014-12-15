@@ -8,7 +8,7 @@ This is the hardware we are developing for:
 ##Head-Mounted Display
 Oculus Rift DK2
 ##Tracking
-OptiTrack Flex ??
+OptiTrack Flex 3
 
 #ARLib
 This is the main thing we are developing here:
