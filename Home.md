@@ -4,7 +4,7 @@ Welcome to the OculusMeetsAR wiki!
 This is the hardware we are developing for:
 ##Cameras
 2x Logitech C310
-3D-Printed camera mounts.
+3D-Printed camera mounts and lens mounts.
 ##Head-Mounted Display
 Oculus Rift DK2
 ##Tracking
@@ -12,15 +12,21 @@ OptiTrack Flex 3
 
 #ARLib
 This is the main thing we are developing here:
-##ARLibVision
+##[ARLibVideo](https://github.com/ands/OculusMeetsAR/wiki/Video-Module)
 The library that grabs real-time images from the cameras attached to the Oculus Rift DK2.
 ##[ARLibOculus](https://github.com/ands/OculusMeetsAR/wiki/Oculus-Module)
-A small object-oriented wrapper for LibOVR. Only the needed parts.
+A small wrapper for LibOVR. Only the needed parts.
 ##[ARLibTracking](https://github.com/ands/OculusMeetsAR/wiki/Tracking-Module)
-An object-oriented rigid body tracking input library on top of the NatNetSDK.
+An rigid body tracking input library on top of the NatNetSDK.
 ##[ARLibOgre](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module)
 The library that makes it easy to use ARLib in OGRE v1.9.
-This should be the only library part of ARLib that depends on OGRE!
+This is the only part of ARLib that depends on OGRE!
+##[ARLibSound](https://github.com/ands/OculusMeetsAR/wiki/Sound-Module)
+TODO
 
 #ARLib_Samples
-These are some example projects that show off our framework.
+These are simple example projects that show how to use ARLib with OGRE.
+##SimpleScene
+A simple example scene with some static objects placed around you.
+##RemoteGame
+A simple game where one has to defend against the laser bullets of a Star Wars Remote.
