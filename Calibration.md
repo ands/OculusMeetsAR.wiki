@@ -15,7 +15,7 @@ Now select the snapshots, you want to use for calibration. Here we decided to ch
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/4%20-%20keypoints.jpg)
 Select the second option and choose the method for keypoint extraction and matching - [SIFT](http://en.wikipedia.org/wiki/Scale-invariant_feature_transform), chessboard detection (using OpenCV's chessboard corner detector), or a combination of both. 
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/5%20-%20keypoints.jpg)
-If you choose the first or last method, you have the option to check the matches manually.
+If you choose the first or last method, you will have the option to check the matches manually.
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/6%20-%20keypoints.jpg)
 If you want to this, for every match you will get an image like this.
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/7%20-%20keypoints.jpg)
