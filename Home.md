@@ -3,14 +3,15 @@ Welcome to the OculusMeetsAR wiki!
 #Hardware Requirements
 This is the hardware we are developing for:
 ##Cameras
-2x Logitech C310
+2x [Logitech C310](http://www.logitech.com/de-de/product/hd-webcam-c310)
 3D-Printed camera mounts and lens mounts.
 ##Head-Mounted Display
-Oculus Rift DK2
+[Oculus Rift DK2](https://www.oculus.com/dk2/)
 ##Tracking
-OptiTrack Flex 3
+[OptiTrack Flex 3](http://www.optitrack.com/products/flex-3/)
 
-#[Calibration](https://github.com/ands/OculusMeetsAR/wiki/Calibration)
+#Calibration
+Our tool for stereo calibration is located in the [hardware folder](https://github.com/ands/OculusMeetsAR/tree/master/Hardware). Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide.
 
 #ARLib
 This is the main thing we are developing here:
