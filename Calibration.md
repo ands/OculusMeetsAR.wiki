@@ -19,7 +19,7 @@ If you choose the first or last method, you will have the option to check the ma
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/6%20-%20keypoints.jpg)
 If you want to this, for every match you will get an image like this.
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/7%20-%20keypoints.jpg)
-Now press the RIGHT ARROW KEY to accept the currently displayed match or any other key to reject. After matching the keypoints of an image pair, the console will tell you, how many matches you accepted and how many of those were added to the final collection of matches.
+Now press the RIGHT ARROW KEY to accept the currently displayed match or any other key to reject. After matching the keypoints of an image pair, the console will tell you, how many matches you accepted and how many of those were added to the final collection of matches. Some correct matches might be discarded because of previously added very similar matches.
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/8%20-%20keypoints.jpg)
 
 6. Approximate the epipolar geometry (main menu option 4).
