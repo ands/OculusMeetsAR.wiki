@@ -21,7 +21,7 @@ If you want to examine the matches manually, for every match you will get an ima
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/7%20-%20keypoints.jpg)
 Now press the RIGHT ARROW KEY to accept the currently displayed match or any other key to reject it. After matching the keypoints of an image pair, the console will tell you, how many matches you accepted and how many of those were added to the final collection of matches. Some correct matches might be discarded because of previously added very similar matches.
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/8%20-%20keypoints.jpg)
-For chessboard matching you need to enter the (inner) chessboard size (e.g. for a standard 8x8 chessboard enter 7 as x-size as well as y-size).
+For chessboard matching you need to enter the number of inner chessboard corners (e.g. for a standard 8x8 chessboard enter 7 as x-size as well as y-size).
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/9%20-%20keypoints.jpg)
 
 6. Approximate the [epipolar geometry](http://en.wikipedia.org/wiki/Epipolar_geometry) (main menu option 4). With the calculated or selected matches we now want to estimate the fundamental matrix as well as the homographies, which we can use to rectify our camera streams.
