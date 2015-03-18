@@ -6,15 +6,18 @@ Initialization of the tracking manager requires the user to hand over the necess
 
     TrackingManager tManager = TrackingManager(ARLib::ARLIB_NATNET | ARLib::ARLIB_RIFT, frameBufferSize, debugOutput);
 
-where frameBufferSize determines the buffer size for retroactive querys (more on that later) and debugOutput is a boolean value enabling debug console output. In this example the tracking manager is set up to connect to a NatNet Server (i.e Motive etc.) as well as reading tracking data from the rifts inertial sensors, providing more stability in the tracking data (there is also support for multiple rifts).
+where frameBufferSize determines the buffer size for retroactive queries (more on that later) and debugOutput is a boolean value enabling debug console output. In this example the tracking manager is set up to connect to a NatNet Server (i.e Motive etc.) as well as reading tracking data from the rifts inertial sensors, providing more stability in the tracking data (there is also support for multiple rifts).
 
 Furthermore the following parameters can (and some have to) be set.
 
-|Function Name|Parameters|Default Values|Description|Required for (NatNet,Rift)
+|Function Name|Parameters|Default Values|Description|Necessary for (NatNet,Rift)
 |---|---|---|---|---|
 |setNatNetConnectionType|   |none|   |(true, false)|
-|setNatNetClientIP|string serverIP|localhost|The IP address on which your application runs this is typically the default value|(true, false)|
+|setNatNetClientIP|string serverIP|localhost|The IP address on which your application runs|(true, false)|
 |setNatNetServerIP|string clientIP|localhost|The IP address of the NatNet Server|(true, false)|
+|setNatNetHostCommandPort|int port|1510|Network port for commands|(false, false)|
+|setNatNetHostDataPort|int port|1511|Network port for streaming data|(false, false)|
+|setFrameEvaluationMethod|enum FRAME_EVALUATION_METHOD|FRAME_ROUND|Inter-Frame evaluation method for retroactive queries|(false, false)|
 
 Atfer the setting of the required values, the initialize function of the tracking manager can be called for example in the following way:
 
@@ -26,4 +29,8 @@ Atfer the setting of the required values, the initialize function of the trackin
 Depending on wether the tracking is critical for your application or not you should exit your program.
 
 #Using the Tracking Manager
-The tracking manager needs to be updated on a regular basis (i.e. your event-loop). To make objects behave according to the tracking data (i.e. ridig body transformations) they have to inherit from the abstract base class `RigidBodyEventListener`. On each event cycle the manager will notify its listeners of any change in their transformation- or other parameters. A `RigidBodyEventListener` has a, not necessarily unique, ID, which is used to create a correspondence between the rigid bodies on the server (Motive etc.) and the rigid bodies in your application. 
+The tracking manager needs to be updated on a regular basis (i.e. your event-loop), if your are using the Oculus Rift. For smooth transformations, this should happen at least 75 times per second, that is the frame rate supported by the Oculus DK2, or 60 times per second for the DK1. 
+
+To make objects behave according to the tracking data (i.e. ridig body transformations) they have to inherit from the abstract base class `RigidBodyEventListener`. On each event cycle the manager will notify its listeners of any change in their transformations. A `RigidBodyEventListener` has a, not necessarily unique, ID, which is used to create a correspondence between the rigid bodies on the server (Motive etc.) and the rigid bodies in your application. 
+
+For the Oculus there is a specialized `RigidBodyEventListener` the `RiftRigidBodyEventListener`. The `RiftSceneNode` from the [OgreModule](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module) is such a specialized listener. On Registration with the Tracking Manager, a handle to the rift is saved and queried for positional data each frame.
