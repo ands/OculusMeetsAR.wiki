@@ -4,6 +4,7 @@ Welcome to the OculusMeetsAR wiki!
 This is the hardware we are developing for:
 ##Cameras
 2x [Logitech C310](http://www.logitech.com/de-de/product/hd-webcam-c310)
+
 [3D-Printed camera mounts and lens mounts](https://github.com/ands/OculusMeetsAR/tree/master/Hardware/Printmodels)
 ##Head-Mounted Display
 [Oculus Rift DK2](https://www.oculus.com/dk2/)
