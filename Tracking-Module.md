@@ -34,3 +34,7 @@ The tracking manager needs to be updated on a regular basis (i.e. your event-loo
 To make objects behave according to the tracking data (i.e. ridig body transformations) they have to inherit from the abstract base class `RigidBodyEventListener`. On each event cycle the manager will notify its listeners of any change in their transformations. A `RigidBodyEventListener` has a, not necessarily unique, ID, which is used to create a correspondence between the rigid bodies on the server (Motive etc.) and the rigid bodies in your application. 
 
 For the Oculus there is a specialized `RigidBodyEventListener` the `RiftRigidBodyEventListener`. The `RiftSceneNode` from the [OgreModule](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module) is such a specialized listener. On Registration with the Tracking Manager, a handle to the rift is saved and queried for positional data each frame.
+
+#Retroactive Queries
+
+The camera images need to be placed in front of the virtual camera, which is of course a representant of the Oculus. But to reduce the effect of latency, which is naturally imposed by the webcams, the images need to be placed where they were at capture time. This solution works rather nicely in situations where the camera motion is not particularly fast. When the camera is moving faster the user will experience black borders at the edge of the screen, because the images could not cover the whole rendering area. To query the position of the `RiftRigidBodyEventListener`.
