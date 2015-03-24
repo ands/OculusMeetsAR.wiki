@@ -7,4 +7,4 @@ const char *ocamModelParametersFilename = NULL,
 float videoDistance = 4.0f,
 const char *homographyMatrixFilename = NULL);`
 
-
+In order to undistort the video (using the ocam parameters mentioned in the [calibration section](https://github.com/ands/OculusMeetsAR/wiki/Calibration)) and rectify it according to a previously approximated homography, you need to hand over the filenames. Furthermore we used cameraNumber 0 for the left and 1 for the right camera. The videoDistance is similar to a zoom factor applied to the video (look at `void calculateUndistortionMap(float *xyMap)` to see its effect).
