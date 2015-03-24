@@ -2,6 +2,6 @@ In order to grab the video from the two Logitech C310 webcams we used the captur
 
 However if you just want to use the video module with two C310 and the drivers provided by Logitech, you'll just have to create a VideoPlayer instance via
 
-VideoPlayer(int cameraNumber, const char *ocamModelParametersFilename, float _videoDistance, const char *homographyMatrixFilename)
+`VideoPlayer(int cameraNumber, const char *ocamModelParametersFilename, float _videoDistance, const char *homographyMatrixFilename)`
 
-...
+
