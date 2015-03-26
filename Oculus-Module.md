@@ -6,22 +6,23 @@ In fact, it doesn't depend on anything at all!
 
 ##Static Methods
 
-- ```C++
+```C++
 static void init();
 ```
 Initializes LibOVR. Must be called once before using anything else in ARLibOculus.
+---
 
-
-- ```C++
+```C++
 static void shutdown();
 ```
 Shuts down LibOVR. Should be called once after deleting all ARLib::Rift instances.
+---
 
-
-- ```C++
+```C++
 static bool available(int id);
 ```
 Test if an Oculus Rift device with the specified id is connected (0 is the first connected Rift).
+---
 
 ##Methods
 
@@ -36,7 +37,7 @@ enum RIFT_ERROR_CODE
 RIFT_ERROR_CODE initialize(int id);
 ```
 Initializes this instance. Tries to connect to the Oculus Rift device with the specified id. Returns RIFT_OK on success.
-
+---
 
 ```C++
 void getTextureSizes(
@@ -44,7 +45,7 @@ void getTextureSizes(
 	int *size2dR);
 ```
 Writes the recommended render target texture/framebuffer resolutions for each eye into the specified int[2] arrays.
-	
+---
 
 ```C++
 void getUVScalesAndOffsets(
@@ -53,7 +54,7 @@ void getUVScalesAndOffsets(
 ```
 Writes texture coordinate shader parameters for each eye to the specified float[2] arrays.
 These have to be passed as uniforms to the [ARLibOculusDistortionVertex.glsl](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/ogre_media/ARLibOculusDistortionVertex.glsl) shader.
-	
+---
 
 ```C++
 struct DistortionVertex
@@ -71,7 +72,7 @@ void getDistortionGeometries(
 	DistortionVertex **verticesR, int *vertexNumR, unsigned short **indicesR, int *indexNumR);
 ```
 Writes pointers to triangle mesh data and data quantities for the distortion meshes of each eye to the specified locations.
-	
+---
 
 ```C++
 void getProjections(
@@ -80,25 +81,25 @@ void getProjections(
 	float *aspectRatioR, float *projection4x4R);
 ```
 For specified near and far distances, writes device aspect ratios and projection matrices for each eye into the specified locations.
-	
+---
 
 ```C++
 void getPose(float *position3d, float *orientationQuaternionXYZW);
 ```
 Writes the latest LibOVR tracking position and orientation to the specified float[3] and float[4] arrays.
-
+---
 
 ```C++
 void recenterPose();
 ```
 Will recenter the tracking position and orientation (yaw component) to the current pose.
-
+---
 
 ```C++
 float getInterpupillaryDistance();
 ```
 Returns the configured IPD (interpupillary distance) for the current LibOVR user.
-
+---
 
 ```C++
 bool isPositionCurrentlyTracked();
@@ -107,3 +108,4 @@ bool isCameraPoseCurrentlyTracked();
 bool isPositionTrackingConnected();
 ```
 Various LibOVR tracking state flags.
+---
