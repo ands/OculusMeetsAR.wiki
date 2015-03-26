@@ -2,7 +2,8 @@ ARLibOculus is just a lightweight single-class wrapper for the needed parts of L
 Including [ARLib/Oculus/Rift.h](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Oculus/Rift.h) won't pull any LibOVR header files into your compilation unit.
 In fact, it doesn't depend on anything at all!
 
-- [ARLib::Rift](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Oculus/Rift.h)
+#[ARLib::Rift](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Oculus/Rift.h)
+
 	Initializes LibOVR. Must be called once before using anything else in ARLibOculus.
 	```C++
 	static void init();
