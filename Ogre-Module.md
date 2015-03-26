@@ -67,7 +67,7 @@ DebugRenderTarget(Ogre::RenderWindow *renderWindow);
 ```
 
 ###[ARLib::RiftVideoScreens](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Ogre/RiftVideoScreens.h)
-RiftVideoScreens manages the streaming and placement of the camera images.
+RiftVideoScreens manages the streaming and placement of camera images.
 The camera images are placed at the location in the scene where they have been captured (according to their capture timestamp and the Rifts' tracking data history).
 ```C++
 // constructor
