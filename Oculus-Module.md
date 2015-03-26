@@ -6,19 +6,19 @@ In fact, it doesn't depend on anything at all!
 
 ##Static Methods
 
-```C++
+- ```C++
 static void init();
 ```
 Initializes LibOVR. Must be called once before using anything else in ARLibOculus.
 
 
-```C++
+- ```C++
 static void shutdown();
 ```
 Shuts down LibOVR. Should be called once after deleting all ARLib::Rift instances.
 
 
-```C++
+- ```C++
 static bool available(int id);
 ```
 Test if an Oculus Rift device with the specified id is connected (0 is the first connected Rift).
@@ -26,6 +26,13 @@ Test if an Oculus Rift device with the specified id is connected (0 is the first
 ##Methods
 
 ```C++
+enum RIFT_ERROR_CODE
+{
+	RIFT_OK,
+	RIFT_CONNECTION_ERROR,
+	RIFT_TRACKING_ERROR
+};
+
 RIFT_ERROR_CODE initialize(int id);
 ```
 Initializes this instance. Tries to connect to the Oculus Rift device with the specified id. Returns RIFT_OK on success.
