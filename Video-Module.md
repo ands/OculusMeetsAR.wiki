@@ -10,3 +10,9 @@ const char *homographyMatrixFilename = NULL);`
 In order to undistort the video (using the ocam parameters mentioned in the [calibration section](https://github.com/ands/OculusMeetsAR/wiki/Calibration)) and rectify it according to a previously approximated homography, you need to hand over the filenames. Furthermore we used cameraNumber 0 for the left and 1 for the right camera. The videoDistance is similar to a zoom factor applied to the video (look at `void calculateUndistortionMap(float *xyMap)` to see its effect).
 
 After initialization the videoPlayer will immediately start capturing. To get a pointer to the current video frame memory in the BGR format, you then just have to call videoPlayer's function `void * update(LARGE_INTEGER *captureTimeStamp = NULL);`.
+
+#Tips & Problem solving
+- One camera can be attached to the built-in USB port of the Oculus Rift DK2, if the DK2s additional power supply is used.
+- We couldn't get more than one video stream over that built-in USB port. The second camera needs a separate USB cord.
+- Sometimes, the Logitech driver enables a digital zoom (Probably to lower the amount of data transferred over a USB root hub). Use a different USB port for one of the cameras.
+- Camera enumeration seems to happen in exactly the same order each time.
