@@ -5,35 +5,35 @@ In fact, it doesn't depend on anything at all!
 - [ARLib::Rift](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Oculus/Rift.h)
 	- Static Methods:
 		Initializes LibOVR. Must be called once before using anything else in ARLibOculus.
-		**void init();**
+		- **void init();**
 		
 		Shuts down LibOVR. Should be called once after deleting all ARLib::Rift instances.
-		**void shutdown();**
+		- **void shutdown();**
 		
 		Test if an Oculus Rift device with the specified id is connected (0 is the first connected Rift).
-		**bool available(int id);**
+		- **bool available(int id);**
 	
 	- Methods:
 		Initializes this instance. Tries to connect to the Oculus Rift device with the specified id. Returns RIFT_OK on success.
-		**RIFT_ERROR_CODE initialize(int id);**
+		- **RIFT_ERROR_CODE initialize(int id);**
 		
 		Writes the recommended render target texture/framebuffer resolutions for each eye into the specified int[2] arrays.
-		**void getTextureSizes(
+		- **void getTextureSizes(
 			int *size2dL,
 			int *size2dR);**
 			
 		Writes texture coordinate shader parameters for each eye to the specified float[2] arrays.
 		These have to be passed as uniforms to the [ARLibOculusDistortionVertex.glsl](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/ogre_media/ARLibOculusDistortionVertex.glsl) shader.
-		**void getUVScalesAndOffsets(
+		- **void getUVScalesAndOffsets(
 			float *scale2dL, float *offset2dL,
 			float *scale2dR, float *offset2dR);**
 			
 		Writes pointers to triangle mesh data and data quantities for the distortion meshes of each eye to the specified locations.
-		**void getDistortionGeometries(
+		- **void getDistortionGeometries(
 			DistortionVertex **verticesL, int *vertexNumL, unsigned short **indicesL, int *indexNumL,
 			DistortionVertex **verticesR, int *vertexNumR, unsigned short **indicesR, int *indexNumR);**
 		
-		struct DistortionVertex
+		*struct DistortionVertex
 		{
 			float ScreenPosNDC[2]; // [-1,+1],[-1,+1] over the entire framebuffer.
 			float TimeWarpFactor;  // Lerp factor between time-warp matrices. Can be encoded in Pos.z.
@@ -41,25 +41,25 @@ In fact, it doesn't depend on anything at all!
 			float TanEyeAnglesR[2];
 			float TanEyeAnglesG[2];
 			float TanEyeAnglesB[2];
-		};
+		};*
 			
 		For specified near and far distances, writes device aspect ratios and projection matrices for each eye into the specified locations.
-		**void getProjections(
+		- **void getProjections(
 			float znear, float zfar, bool rightHanded,
 			float *aspectRatioL, float *projection4x4L,
 			float *aspectRatioR, float *projection4x4R);**
 			
 		Writes the latest LibOVR tracking position and orientation to the specified float[3] and float[4] arrays.
-		**void getPose(float *position3d, float *orientationQuaternionXYZW);**
+		- **void getPose(float *position3d, float *orientationQuaternionXYZW);**
 		
 		Will recenter the tracking position and orientation (yaw component) to the current pose.
-		**void recenterPose();**
+		- **void recenterPose();**
 		
 		Returns the configured IPD (interpupillary distance) for the current LibOVR user.
-		**float getInterpupillaryDistance();**
+		- **float getInterpupillaryDistance();**
 
 		Various LibOVR tracking state flags.
-		**bool isPositionCurrentlyTracked();
-		bool isOrientationCurrentlyTracked();
-		bool isCameraPoseCurrentlyTracked();
-		bool isPositionTrackingConnected();**
+		- **bool isPositionCurrentlyTracked();**
+		- **bool isOrientationCurrentlyTracked();**
+		- **bool isCameraPoseCurrentlyTracked();**
+		- **bool isPositionTrackingConnected();**
