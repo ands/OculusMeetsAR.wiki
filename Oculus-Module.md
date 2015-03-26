@@ -6,10 +6,12 @@ In fact, it doesn't depend on anything at all!
 
 ##Static Methods
 
+---
+
 ```C++
 static void init();
 ```
-Initializes LibOVR. Must be called once before using anything else in ARLibOculus.
+Initializes LibOVR. Must be called once before using anything else from ARLibOculus.
 
 ---
 
@@ -28,6 +30,8 @@ Test if an Oculus Rift device with the specified id is connected (0 is the first
 ---
 
 ##Methods
+
+---
 
 ```C++
 enum RIFT_ERROR_CODE
