@@ -30,7 +30,7 @@ TODO
 
 #ARLib_Samples
 These are simple example projects that show how to use ARLib with OGRE.
-##SimpleScene
+##[SimpleScene](https://github.com/ands/OculusMeetsAR/wiki/SimpleScene)
 A simple example scene with some static objects placed around you.
-##RemoteGame
+##[RemoteGame](https://github.com/ands/OculusMeetsAR/wiki/RemoteGame)
 A simple game where one has to defend against the laser bullets of a Star Wars Remote.
