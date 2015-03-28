@@ -2,12 +2,12 @@ Welcome to the OculusMeetsAR wiki!
 
 #Hardware Requirements
 This is the hardware we were developing for:
-2x [Logitech C310 Webcams](http://www.logitech.com/de-de/product/hd-webcam-c310)
-[3D-Printed camera mounts and lens mounts](https://github.com/ands/OculusMeetsAR/tree/master/Hardware/Printmodels)
-[Oculus Rift DK2 Head-Mounted Display](https://www.oculus.com/dk2/)
-[OptiTrack Flex 3 Tracking System](http://www.optitrack.com/products/flex-3/)
+- 2x [Logitech C310 Webcams](http://www.logitech.com/de-de/product/hd-webcam-c310)
+- [3D-Printed camera mounts and lens mounts](https://github.com/ands/OculusMeetsAR/tree/master/Hardware/Printmodels)
+- [Oculus Rift DK2 Head-Mounted Display](https://www.oculus.com/dk2/)
+- [OptiTrack Flex 3 Tracking System](http://www.optitrack.com/products/flex-3/)
 
-#Camera calibration
+##Camera calibration
 Our tool for stereo calibration is located in the [hardware folder](https://github.com/ands/OculusMeetsAR/tree/master/Hardware).
 Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide.
 
@@ -33,7 +33,7 @@ Provides all the shaders, materials, render targets and abstracted components th
 [//]: # (TODO)
 
 #ARLib_Samples
-These are simple example projects that demonstrate the usage of ARLib within OGRE.
+We provide two simple example projects that demonstrate the usage of ARLib within OGRE:
 ##[SimpleScene](https://github.com/ands/OculusMeetsAR/wiki/SimpleScene)
 A simple example scene with some static objects placed around the origin.
 ##[RemoteGame](https://github.com/ands/OculusMeetsAR/wiki/RemoteGame)
