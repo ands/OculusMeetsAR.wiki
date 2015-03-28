@@ -20,7 +20,7 @@ Using the keybindings below, you may want to finetune the video positions and si
 - **'0'**: Decrease the amount of constant video latency (for the retroactive positioning of video frames in the scene).
 - **'Q'**: Increase the interpupillary distance in the video background.
 - **'E'**: Decrease the interpupillary distance in the video background.
-- Eye selection: The left eye is selected by default. While the 'Ctrl' key is pressed, the right eye is selected.
+- **'CTRL'**: Eye selection. The left eye is selected by default. While the key is pressed, the right eye is selected.
 - **'D'**: Move the video placement for the selected eye to the right.
 - **'A'**: Move the video placement for the selected eye to the left.
 - **'W'**: Move the video placement for the selected eye up.
