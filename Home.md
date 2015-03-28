@@ -16,25 +16,22 @@ Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-
 #ARLib
 This is the main library we are developing here. It is comprised of the following modules:
 
-*[ARLibVideo](https://github.com/ands/OculusMeetsAR/wiki/Video-Module):*
-
+[*ARLibVideo*](https://github.com/ands/OculusMeetsAR/wiki/Video-Module):
 The stereo video input library.
 It grabs real-time video streams from the two cameras attached to the Oculus Rift DK2
 and provides coordinate lookup tables to undistort them according to their lens parameters and
 align them to one another according to their precalculated homographies.
 
-*[ARLibOculus](https://github.com/ands/OculusMeetsAR/wiki/Oculus-Module):*
+[*ARLibOculus*](https://github.com/ands/OculusMeetsAR/wiki/Oculus-Module):
 A small wrapper for LibOVR.
 Only the needed parts.
 It initializes the HMD, provides the LibOVR configuration parameters and the latest LibOVR tracking data.
 
-*[ARLibTracking](https://github.com/ands/OculusMeetsAR/wiki/Tracking-Module):*
-
+[*ARLibTracking*](https://github.com/ands/OculusMeetsAR/wiki/Tracking-Module):
 The rigid body tracking library.
 It uses the NatNetSDK and/or ARLibOculus to provide the latest positions and orientations of rigid bodies as well as a fraction of their tracking history for retroactive queries.
 
-*[ARLibOgre](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module):*
-
+[*ARLibOgre*](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module):
 The OGRE 1.9 interface library.
 The only part of ARLib that depends on OGRE!
 Provides all the shaders, materials, render targets and abstracted components that can be directly inserted into a scene.
@@ -45,10 +42,8 @@ Provides all the shaders, materials, render targets and abstracted components th
 #ARLib_Samples
 We provide two simple example projects that demonstrate the usage of ARLib within OGRE:
 
-*[SimpleScene](https://github.com/ands/OculusMeetsAR/wiki/SimpleScene):*
-
+[*SimpleScene*](https://github.com/ands/OculusMeetsAR/wiki/SimpleScene):
 A simple example scene with some static objects placed around the origin.
 
-*[RemoteGame](https://github.com/ands/OculusMeetsAR/wiki/RemoteGame):*
-
+[*RemoteGame*](https://github.com/ands/OculusMeetsAR/wiki/RemoteGame):
 A simple game where one has to defend against laser bullets of a Star Wars Remote.
