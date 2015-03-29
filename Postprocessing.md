@@ -3,12 +3,12 @@ This page explains the integration of postprocessing effects into the stereo out
 #[GlowRenderTarget](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/RemoteGame/src/GlowRenderTarget.cpp)
 As you can see in [GlowRenderTarget.cpp](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/RemoteGame/src/GlowRenderTarget.cpp),
 attaching [RenderTargets](https://github.com/ands/OculusMeetsAR/wiki/Ogre-Module) to the [RiftSceneNode](https://github.com/ands/OculusMeetsAR/blob/master/ARLib/include/ARLib/Ogre/RiftSceneNode.h) can be intercepted (or decorated/wrapped as in the "decorator pattern") by inserting a custom RenderTarget in between the RiftSceneNode and the actual RenderTarget.
-In [GlowRenderTarget.cpp](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/RemoteGame/src/GlowRenderTarget.cpp), the latest viewports for both eye cameras are accessed after they were attached to add a glow effect compositor to them.
+In [GlowRenderTarget.cpp](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/RemoteGame/src/GlowRenderTarget.cpp), the latest viewports for both eye cameras are accessed after they were attached to add a glow effect compositor.
 
 #[NPRWatercolorRenderTarget](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/Common/src/NPRWatercolorRenderTarget.cpp)
 [NPRWatercolorRenderTarget.cpp](https://github.com/ands/OculusMeetsAR/blob/master/ARLib_Samples/Common/src/NPRWatercolorRenderTarget.cpp) demonstrates a more advanced example for postprocessing.
-Instead of just directly rendering and compositing into the destination RenderTarget, the eye camera images are passed blurred and also unchanged to an OGRE MultiRenderTarget.
-The blurred images are used to make voronoi tilings of the screens (the brushstrokes), while edges detected in the original images are subtracted from the voronoi tilings (sharp outlines).
+Instead of just directly rendering and compositing into the destination RenderTarget, the eye camera images are passed both blurred and unchanged to an OGRE MultiRenderTarget.
+The blurred images are used to make voronoi-like tilings of the input image (the brushstrokes), while edges detected in the original images are subtracted from the voronoi tilings (sharp outlines).
 The results are presented in separate scenes, which are seen by another set of cameras.
 Those cameras are finally passed to the destination RenderTarget.
 
