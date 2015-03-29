@@ -42,3 +42,7 @@ The camera images need to be placed in front of the virtual camera, which is of 
     RigidBody* TrackingManager::evaluateRigidBody(unsigned int ID, const long long& retroActiveQuery);
 
 ID is of course the RigidBody identifier, and retroActiveQuery is the desired Timestamp formated equavalently to the QueryPerformanceCounter function. 
+
+#Cleaning Up
+
+If the Tracking Manager is no longer used simply delete the handle to it. The cleanup will be taken care of by the destructor. 
