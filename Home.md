@@ -6,6 +6,7 @@ You do not need any of the hardware present to develop with ARLib!
 The hardware we were developing for:
 - 2x [Logitech C310 Webcams](http://www.logitech.com/de-de/product/hd-webcam-c310)
 - [3D-Printed camera mounts and lens mounts](https://github.com/ands/OculusMeetsAR/tree/master/Hardware/Printmodels)
+- 2x [Fisheye 1.8mm lens F2.0](http://www.camera2000.com/en/cctv-board-security-video-camera-1-8mm-lens-f2-0.html)
 - [Oculus Rift DK2 Head-Mounted Display](https://www.oculus.com/dk2/)
 - [OptiTrack Flex 3 Tracking System](http://www.optitrack.com/products/flex-3/)
 
