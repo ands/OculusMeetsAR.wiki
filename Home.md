@@ -9,6 +9,10 @@ The hardware we were developing for:
 - [Oculus Rift DK2 Head-Mounted Display](https://www.oculus.com/dk2/)
 - [OptiTrack Flex 3 Tracking System](http://www.optitrack.com/products/flex-3/)
 
+Here is an exploded-view drawing of our modified HMD:
+![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/3%20-%20imageloader.jpg)
+The components from left to right: Oculus Rift DK2, 3D-printed camera mount, Logitech C310s, 3D-printed lens mounts, lenses.
+
 ##Camera calibration
 Our tool for stereo calibration is located in the [hardware folder](https://github.com/ands/OculusMeetsAR/tree/master/Hardware).
 Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide.
