@@ -10,7 +10,7 @@ The hardware we were developing for:
 - [OptiTrack Flex 3 Tracking System](http://www.optitrack.com/products/flex-3/)
 
 Here is an exploded-view drawing of our modified HMD:
-![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/3%20-%20imageloader.jpg)
+![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/explosion.jpg)
 The components from left to right: Oculus Rift DK2, 3D-printed camera mount, Logitech C310s, 3D-printed lens mounts, lenses.
 
 ##Camera calibration
