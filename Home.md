@@ -14,7 +14,10 @@ Here is an exploded-view drawing of our modified HMD:
 ![](https://raw.githubusercontent.com/wiki/ands/OculusMeetsAR/images/explosion.jpg)
 The components from left to right: Oculus Rift DK2, 3D-printed camera mount, Logitech C310s, 3D-printed lens mounts, lenses.
 
-##Camera calibration
+##Lens selection and camera calibration
+Regarding our hardware choices we recommend William Steptoe's [documentation on his project AR-Rift](http://willsteptoe.com/post/67399683294/ar-rift-camera-selection-part-2). According to different user-reports, the actual horizontal FOV of the DK2, which should be matched by the lenses, is only about 80°-90°. With our lenses, we got a vertical* FOV of approximately 75°, so for a more accurat matching one might want to buy lenses with a lower focal lenght. To prevent easy mistakes on your search for other lenses, we recommend [this post by Brandon Pomeroy](http://pomeroyprinting.blogspot.de/2014/04/modifying-logitech-c310-hd-webcam.html).
+*Remark: This is the relevant FOV since the cameras are mounted with a 90° rotation!
+
 Our tool for stereo calibration is located in the [hardware folder](https://github.com/ands/OculusMeetsAR/tree/master/Hardware).
 Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide.
 
