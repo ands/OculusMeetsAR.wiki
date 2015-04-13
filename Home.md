@@ -19,8 +19,7 @@ Regarding our hardware choices we recommend William Steptoe's [documentation on 
 
 *Remark: This is the relevant FOV since the cameras are mounted with a 90° rotation!
 
-Our tool for stereo calibration is located in the [hardware folder](https://github.com/ands/OculusMeetsAR/tree/master/Hardware).
-Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide.
+For calibration we used Davide Scaramuzzas [OCamCalib toolbox](https://sites.google.com/site/scarabotix/ocamcalib-toolbox) along with a small [stereo calibration tool](https://github.com/ands/OculusMeetsAR/tree/master/Hardware), we implemented using OpenCV. Click [here](https://github.com/ands/OculusMeetsAR/wiki/Calibration) for a step-by-step guide and technical details.
 
 #ARLib
 This is the main library we are developing here. It is comprised of the following modules:
